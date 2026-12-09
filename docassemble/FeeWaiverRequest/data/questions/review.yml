@@ -341,7 +341,6 @@ review:
       - unable_to_pay
       - assets_list
       - obligations_list
-      - clear_all_pa_programs
     button: |
       **Public assistance received:**
       ${ word(yesno(pa_received)) }
