@@ -5,6 +5,7 @@ Fee Waiver Request
 ## Author
 Brett Harrison of Maverick & Mitchell LLC
 ## Change log
+* 12/9/26   Add and edit fields to share MC97a with Name Change tool; try fix for pa_supplemental_security exceptions 1.2.4
 * 7/31/26   Remove "reconsider" on block to address exceptions in divorce tools; minor styling change on cover letter
 * 6/5/26    Update MC20; headings style change; prep for new embedded survey method; close loophole that allowed no public assistance selection; add code for confidential address tag for divorce/custody interviews; fix help language for divorce/custody interviews 1.2.2
 * 12/12/25  Update embed code; update formatting on instructions 1.2.1

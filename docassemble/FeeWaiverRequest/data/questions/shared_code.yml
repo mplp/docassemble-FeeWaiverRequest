@@ -48,7 +48,6 @@ validation code: |
   if not (pa_food_assistance_program or pa_medicaid or pa_family_independence_program or pa_women_infants_children or pa_state_disability or pa_state_emergency_relief or pa_refugee_assistance or pa_supplemental_security or pa_other):
     validation_error("You must select at least one type of public assistance. Please go back and change your answers if do not get public assistance.")
 ---
-depends on: pa_received
 code: |
   if pa_received == False:
     pa_food_assistance_program = False
@@ -60,6 +59,8 @@ code: |
     pa_refugee_assistance = False
     pa_supplemental_security = False
     pa_other = False
+
+  clear_all_pa_programs = True
 ---
 code: >-
   pa_mdhhs = pa_food_assistance_program or pa_medicaid or pa_family_independence_program or 
